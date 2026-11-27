@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`115ae2d`](https://github.com/stdlib-js/stdlib/commit/115ae2d790e650c85f8b882cfa753e554064be48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/entropy` [(#16880)](https://github.com/stdlib-js/stdlib/pull/16880) _(by Razeen Shaheed)_
 -   [`4d755b3`](https://github.com/stdlib-js/stdlib/commit/4d755b30c5f4f60e30f739d9344ee902070a73fa) - **test:** migrate `stats/base/dists/frechet/entropy` to ULP-based assertions [(#14406)](https://github.com/stdlib-js/stdlib/pull/14406) _(by Philipp Burckhardt)_
 -   [`2ab835f`](https://github.com/stdlib-js/stdlib/commit/2ab835f6d0b8721ef7e604d7fdced904bed91443) - **docs:** refactor to use `logEachMap` in examples [(#11485)](https://github.com/stdlib-js/stdlib/pull/11485) _(by Lokesh Ranjan)_
 -   [`f5199d6`](https://github.com/stdlib-js/stdlib/commit/f5199d619314724b7b0627f41aba3114b559cec8) - **bench:** update random value generation for `stats/base/dists/frechet` [(#10317)](https://github.com/stdlib-js/stdlib/pull/10317) _(by Lokesh Ranjan, Philipp Burckhardt)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Shubham
 
 </section>
